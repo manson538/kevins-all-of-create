@@ -144,17 +144,6 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["4230AD68B84A6FBE"]
-			id: "469C576B27224056"
-			tasks: [{
-				id: "7B061A0174671F39"
-				item: { components: { "ftbfiltersystem:filter": "or(item(createornithopterglider:ornithopterglider)item(createornithopterglider:ornithopterglider_orange)item(createornithopterglider:ornithopterglider_magenta)item(createornithopterglider:ornithopterglider_light_blue)item(createornithopterglider:ornithopterglider_yellow)item(createornithopterglider:ornithopterglider_lime)item(createornithopterglider:ornithopterglider_pink)item(createornithopterglider:ornithopterglider_gray)item(createornithopterglider:ornithopterglider_light_gray)item(createornithopterglider:ornithopterglider_cyan)item(createornithopterglider:ornithopterglider_purple)item(createornithopterglider:ornithopterglider_blue)item(createornithopterglider:ornithopterglider_brown)item(createornithopterglider:ornithopterglider_green)item(createornithopterglider:ornithopterglider_red)item(createornithopterglider:ornithopterglider_black))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: -4.5d
-			y: 1.5d
-		}
-		{
 			id: "2D0BBF1DF08E9BE4"
 			tasks: [{
 				id: "4A92390251842D4C"

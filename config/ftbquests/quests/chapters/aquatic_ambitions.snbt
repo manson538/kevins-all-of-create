@@ -43,7 +43,7 @@
 				id: "6837B5059600A0D8"
 				item: {
 					count: 1
-					id: "createfood:fishcake"
+					id: "minecraft:cooked_cod"
 				}
 				type: "item"
 			}]

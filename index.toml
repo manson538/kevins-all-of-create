@@ -946,7 +946,7 @@ hash = "4512b1f69733a1e1d8e25a9894ae393b433ab3516a3fddbdc3c617efae47c0a1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aquatic_ambitions.snbt"
-hash = "9956733daeb2ea7ccf854107f58e3878bc0dc03003dfa661d013e34b91f9f7b1"
+hash = "f6d9f9e571b85170c63b38e1502ff922ca9f9b140f8263a7cdaa68736f2db87e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bits.snbt"
@@ -978,7 +978,7 @@ hash = "60acf9f1ac27a57d85e65a3167e6ff3c99631539984aae4fd9bc3a380726e6a9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/e_central_kitchen.snbt"
-hash = "359fde219541fb2444303220b8553c3912652064596105bc76e364550e4d09f3"
+hash = "46fafff12d91646b1bf5d046b028d426877513d290a285dab7a3f3f1e225d626"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/eandesite_age.snbt"
@@ -1017,10 +1017,6 @@ file = "config/ftbquests/quests/chapters/etrains.snbt"
 hash = "13cd585133ed1608115f9ef40c61d02d377187a5a1ab0d69d27db9317a0adbe9"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/food_factory.snbt"
-hash = "248a654d2b3e91e02d77fcd061d1177b965352fb43115042d10e314e37d62611"
-
-[[files]]
 file = "config/ftbquests/quests/chapters/frostworks.snbt"
 hash = "1d8f6db7968c9778c8417cb62945ccf1428456cfca93ecc59a182372eb825f12"
 
@@ -1031,10 +1027,6 @@ hash = "5e71861fd11e8fe05bb045d94942c88ec4f1dc87d83309fb1366cda1097e30b6"
 [[files]]
 file = "config/ftbquests/quests/chapters/gadgets_and_gizmos.snbt"
 hash = "2e13797be1b48bbab364363de7223e99401d29a22d4d0f155745d15be8a16e4a"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/new_age.snbt"
-hash = "b49570c979657f48de1500c0892c251b6e937fd0188769a0b1dfd1baca0c2a80"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/offroad.snbt"
@@ -1058,7 +1050,7 @@ hash = "801e37cb4db2d5569fddd644f94176bcadfd270d100fc0214db28bbb3de988de"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/transportation.snbt"
-hash = "4fa96d2057d4863a3068377c1aba0fb0c2f4402f0dba1adad907370c476cca84"
+hash = "2ef5651fd1482ac477a8795a454838cc8adeac548d1f1a266a314016cfd7bdd0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
@@ -1070,11 +1062,11 @@ hash = "ae5c48e6bc5c421dcd959e43ec3b766d52808a433bae081c3a6436d15f5b4df2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "b62c554a636cddf6c4f15e5501609531e94fcab27f63bb4f9863803777f2596f"
+hash = "b353f8c4a783d7640131ea6993fdf1f86d69503a8c83e598ba709f99005facf4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "5e4c99f06e5553181fe6eea24a54cc3d18b2a2cf768b19dc098bdfc58d5994f8"
+hash = "07bdba9b62e14081fc7289b2050fb7376dba5cb7a3ba03534a3a5b8b55053a21"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/create.snbt"

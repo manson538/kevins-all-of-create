@@ -10,15 +10,6 @@
 	images: [
 		{
 			height: 1.0d
-			id: "74C98F568FC915DB"
-			image: "createfood:block/berry_cheesecake_top"
-			rotation: 0.0d
-			width: 1.0d
-			x: -4.0d
-			y: 3.0d
-		}
-		{
-			height: 1.0d
 			id: "4475C8D4D645D875"
 			image: "minecraft:item/fishing_rod"
 			rotation: 0.0d
@@ -283,7 +274,7 @@
 			}]
 			tasks: [{
 				id: "20E4C9D1633BB14F"
-				item: { count: 1, id: "createfood:berry_cream_cake_sweet_berry" }
+				item: { count: 1, id: "minecraft:cake" }
 				type: "item"
 			}]
 			x: -3.5d
