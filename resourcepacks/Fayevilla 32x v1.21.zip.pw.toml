@@ -1,0 +1,13 @@
+name = "Fayevilla 32x v1.21.zip"
+filename = "Fayevilla 32x v1.21.zip"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/6752/70/Fayevilla%2032x%20v1.21.zip"
+hash-format = "sha1"
+hash = "0fcf064143adcaf42df36acc89f55fb35a13de20"
+
+[update]
+[update.curseforge]
+file-id = 6752070
+project-id = 1301664

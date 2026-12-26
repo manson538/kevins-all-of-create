@@ -1,0 +1,13 @@
+name = "tradeworks-1.0.8.jar"
+filename = "tradeworks-1.0.8.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9922/516/tradeworks-1.0.8.jar"
+hash-format = "sha1"
+hash = "e63843fe316dcdbaf2426cfbd490b7faf67c567e"
+
+[update]
+[update.curseforge]
+file-id = 9922516
+project-id = 1477581

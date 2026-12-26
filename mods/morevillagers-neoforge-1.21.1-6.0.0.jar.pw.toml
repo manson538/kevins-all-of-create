@@ -1,0 +1,13 @@
+name = "morevillagers-neoforge-1.21.1-6.0.0.jar"
+filename = "morevillagers-neoforge-1.21.1-6.0.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7526/601/morevillagers-neoforge-1.21.1-6.0.0.jar"
+hash-format = "sha1"
+hash = "508d859b023ba2056c9845c4087db0177bb7825a"
+
+[update]
+[update.curseforge]
+file-id = 7526601
+project-id = 484954

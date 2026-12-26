@@ -1,0 +1,13 @@
+name = "Ar_sa_translations_v6.zip"
+filename = "Ar_sa_translations_v6.zip"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/10231/525/Ar_sa_translations_v6.zip"
+hash-format = "sha1"
+hash = "097222008d1df89560eba370fdb2d0c2496976e3"
+
+[update]
+[update.curseforge]
+file-id = 10231525
+project-id = 1742165

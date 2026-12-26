@@ -1,0 +1,13 @@
+name = "moped-1.1.0-neoforge-1.21.1.jar"
+filename = "moped-1.1.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6703/326/moped-1.1.0-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "551525fa7176891d7fc4d5938d2e3de5be7d9fac"
+
+[update]
+[update.curseforge]
+file-id = 6703326
+project-id = 1291041

@@ -1,0 +1,13 @@
+name = "herbsandharvest-1.21.1-16.jar"
+filename = "herbsandharvest-1.21.1-16.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vTwXWT6w/versions/DnoqxoNa/herbsandharvest-1.21.1-16.jar"
+hash-format = "sha1"
+hash = "c467d40e14cb1e1a1007a78f1c526b9ae4647d7e"
+
+[update]
+[update.modrinth]
+mod-id = "vTwXWT6w"
+version = "DnoqxoNa"

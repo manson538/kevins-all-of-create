@@ -1,0 +1,13 @@
+name = "createsprings-1.2.1-neoforge.jar"
+filename = "createsprings-1.2.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8450/442/createsprings-1.2.1-neoforge.jar"
+hash-format = "sha1"
+hash = "277fda11b39673e74c9b5b9f1187051f6a95a731"
+
+[update]
+[update.curseforge]
+file-id = 8450442
+project-id = 1403841

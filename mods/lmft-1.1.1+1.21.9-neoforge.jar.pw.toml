@@ -1,0 +1,13 @@
+name = "lmft-1.1.1+1.21.9-neoforge.jar"
+filename = "lmft-1.1.1+1.21.9-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7084/444/lmft-1.1.1%2b1.21.9-neoforge.jar"
+hash-format = "sha1"
+hash = "492d597ca216f9d099be112e77a9a5c7ed138770"
+
+[update]
+[update.curseforge]
+file-id = 7084444
+project-id = 656346

@@ -1,0 +1,13 @@
+name = "create_blaze_burner_fuels-1.0.3-neoforge-1.21.1.jar"
+filename = "create_blaze_burner_fuels-1.0.3-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9886/255/create_blaze_burner_fuels-1.0.3-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "876f9c8bc703189d60859903df04479633d8bacf"
+
+[update]
+[update.curseforge]
+file-id = 9886255
+project-id = 1320903

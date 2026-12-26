@@ -1,0 +1,13 @@
+name = "createadvancementplague.zip"
+filename = "createadvancementplague.zip"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/5198/465/createadvancementplague.zip"
+hash-format = "sha1"
+hash = "04e6fbd0d7d22f6f15fba9ee34a9ccb15e0432f6"
+
+[update]
+[update.curseforge]
+file-id = 5198465
+project-id = 989975

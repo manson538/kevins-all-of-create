@@ -1,0 +1,13 @@
+name = "ftb-ultimine-neoforge-2101.1.16.jar"
+filename = "ftb-ultimine-neoforge-2101.1.16.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10133/110/ftb-ultimine-neoforge-2101.1.16.jar"
+hash-format = "sha1"
+hash = "05f903f5e9950b415582d0b1fd540e1eca7bff9d"
+
+[update]
+[update.curseforge]
+file-id = 10133110
+project-id = 386134

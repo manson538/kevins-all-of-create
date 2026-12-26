@@ -1,0 +1,13 @@
+name = "createmechanicalcompanion-1.9-neoforge-1.21.1.jar"
+filename = "createmechanicalcompanion-1.9-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nJ9B5oz1/versions/6ZRWru4y/createmechanicalcompanion-1.9-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "480d35a7f926c1a2b86521be1feb75710b1c838e"
+
+[update]
+[update.modrinth]
+mod-id = "nJ9B5oz1"
+version = "6ZRWru4y"

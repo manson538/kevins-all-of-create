@@ -1,0 +1,13 @@
+name = "create_more_package_couriers_zh_hk.zip"
+filename = "create_more_package_couriers_zh_hk.zip"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/7596/639/create_more_package_couriers_zh_hk.zip"
+hash-format = "sha1"
+hash = "4a00b50dc58e8080211bf3d9c46454ade9ed34e5"
+
+[update]
+[update.curseforge]
+file-id = 7596639
+project-id = 1457759

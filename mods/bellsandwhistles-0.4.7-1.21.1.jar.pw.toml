@@ -1,0 +1,13 @@
+name = "bellsandwhistles-0.4.7-1.21.1.jar"
+filename = "bellsandwhistles-0.4.7-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6299/879/bellsandwhistles-0.4.7-1.21.1.jar"
+hash-format = "sha1"
+hash = "85944080f8bd47dad64a8193a70662cd9ddbb200"
+
+[update]
+[update.curseforge]
+file-id = 6299879
+project-id = 905040

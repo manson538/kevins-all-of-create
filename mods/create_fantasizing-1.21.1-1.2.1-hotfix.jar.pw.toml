@@ -1,0 +1,13 @@
+name = "create_fantasizing-1.21.1-1.2.1-hotfix.jar"
+filename = "create_fantasizing-1.21.1-1.2.1-hotfix.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9959/939/create_fantasizing-1.21.1-1.2.1-hotfix.jar"
+hash-format = "sha1"
+hash = "227925a0e7306da95bc20a44d5c1d30d29719b0d"
+
+[update]
+[update.curseforge]
+file-id = 9959939
+project-id = 1279337

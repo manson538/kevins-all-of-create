@@ -1,0 +1,13 @@
+name = "createaddition-1.7.2.jar"
+filename = "createaddition-1.7.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9029/800/createaddition-1.7.2.jar"
+hash-format = "sha1"
+hash = "8e7158d3144b1ee97e58092fe006675b0e09f6d8"
+
+[update]
+[update.curseforge]
+file-id = 9029800
+project-id = 439890

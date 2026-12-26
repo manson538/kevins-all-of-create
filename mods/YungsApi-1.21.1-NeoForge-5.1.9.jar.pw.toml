@@ -1,0 +1,13 @@
+name = "YungsApi-1.21.1-NeoForge-5.1.9.jar"
+filename = "YungsApi-1.21.1-NeoForge-5.1.9.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8894/736/YungsApi-1.21.1-NeoForge-5.1.9.jar"
+hash-format = "sha1"
+hash = "2c4b740c8ad27bbcb2a21b85b64f011b809aed91"
+
+[update]
+[update.curseforge]
+file-id = 8894736
+project-id = 1015100

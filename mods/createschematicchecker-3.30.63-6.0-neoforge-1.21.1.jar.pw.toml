@@ -1,0 +1,13 @@
+name = "createschematicchecker-3.30.63-6.0-neoforge-1.21.1.jar"
+filename = "createschematicchecker-3.30.63-6.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9765/447/createschematicchecker-3.30.63-6.0-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "8e955d940e07910c1ab44b98c1095ea3fecd5ff2"
+
+[update]
+[update.curseforge]
+file-id = 9765447
+project-id = 1357430

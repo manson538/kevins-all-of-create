@@ -1,0 +1,13 @@
+name = "extra_create_recipes_1.21.1_v1.jar"
+filename = "extra_create_recipes_1.21.1_v1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7370/449/extra_create_recipes_1.21.1_v1.jar"
+hash-format = "sha1"
+hash = "58552805ec6e6ab5ea1069fa7fba676d18006470"
+
+[update]
+[update.curseforge]
+file-id = 7370449
+project-id = 1266786

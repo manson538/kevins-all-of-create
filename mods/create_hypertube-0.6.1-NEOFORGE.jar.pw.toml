@@ -1,0 +1,13 @@
+name = "create_hypertube-0.6.1-NEOFORGE.jar"
+filename = "create_hypertube-0.6.1-NEOFORGE.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9702/624/create_hypertube-0.6.1-NEOFORGE.jar"
+hash-format = "sha1"
+hash = "c62fb925810ab0b59488d0c43d35fc7301ffc51e"
+
+[update]
+[update.curseforge]
+file-id = 9702624
+project-id = 1281336

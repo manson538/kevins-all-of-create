@@ -1,0 +1,13 @@
+name = "create_stuff_additions_zh_hk.zip"
+filename = "create_stuff_additions_zh_hk.zip"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/7589/28/create_stuff_additions_zh_hk.zip"
+hash-format = "sha1"
+hash = "3d751a38bebe96423c97caf0e259e8ba351c8bfe"
+
+[update]
+[update.curseforge]
+file-id = 7589028
+project-id = 1456302

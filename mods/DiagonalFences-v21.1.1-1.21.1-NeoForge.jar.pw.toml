@@ -1,0 +1,13 @@
+name = "DiagonalFences-v21.1.1-1.21.1-NeoForge.jar"
+filename = "DiagonalFences-v21.1.1-1.21.1-NeoForge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5918/197/DiagonalFences-v21.1.1-1.21.1-NeoForge.jar"
+hash-format = "sha1"
+hash = "d77da342ec4fcdea694911cba068e310a0230621"
+
+[update]
+[update.curseforge]
+file-id = 5918197
+project-id = 458048

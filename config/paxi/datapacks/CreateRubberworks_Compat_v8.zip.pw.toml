@@ -1,0 +1,13 @@
+name = "CreateRubberworks_Compat_v8.zip"
+filename = "CreateRubberworks_Compat_v8.zip"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9917/338/CreateRubberworks_Compat_v8.zip"
+hash-format = "sha1"
+hash = "c66178b11c96527d3280f7a5002823a8e678da25"
+
+[update]
+[update.curseforge]
+file-id = 9917338
+project-id = 1540335

@@ -1,0 +1,13 @@
+name = "lithosphere-1.9.jar"
+filename = "lithosphere-1.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iv9jp2k9/versions/U5WCfdKO/lithosphere-1.9.jar"
+hash-format = "sha1"
+hash = "1197851f35c71bebf308afa6334ff2f523437d0c"
+
+[update]
+[update.modrinth]
+mod-id = "iv9jp2k9"
+version = "U5WCfdKO"

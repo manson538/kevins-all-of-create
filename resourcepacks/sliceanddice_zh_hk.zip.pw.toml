@@ -1,0 +1,13 @@
+name = "sliceanddice_zh_hk.zip"
+filename = "sliceanddice_zh_hk.zip"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/7596/632/sliceanddice_zh_hk.zip"
+hash-format = "sha1"
+hash = "bff1024deedb6ca75a732a110db02040e98f6651"
+
+[update]
+[update.curseforge]
+file-id = 7596632
+project-id = 1457757

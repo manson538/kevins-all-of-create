@@ -1,0 +1,13 @@
+name = "rolling-tones-0.2.2.jar"
+filename = "rolling-tones-0.2.2.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/8754/93/rolling-tones-0.2.2.jar"
+hash-format = "sha1"
+hash = "d70d0ad8f1dc00ffba316db953d151c793f02675"
+
+[update]
+[update.curseforge]
+file-id = 8754093
+project-id = 1626954

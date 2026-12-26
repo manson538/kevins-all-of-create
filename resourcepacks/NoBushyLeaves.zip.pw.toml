@@ -1,0 +1,13 @@
+name = "NoBushyLeaves.zip"
+filename = "NoBushyLeaves.zip"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/5495/956/NoBushyLeaves.zip"
+hash-format = "sha1"
+hash = "c2d6ce71489595e7f58530eb22b5121b65ba18bf"
+
+[update]
+[update.curseforge]
+file-id = 5495956
+project-id = 401458

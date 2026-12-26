@@ -1,0 +1,13 @@
+name = "create-stockmarket-1.1.1+mc1.21.1.jar"
+filename = "create-stockmarket-1.1.1+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9066/267/create-stockmarket-1.1.1%2bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "8cb5b4320e0ccbdaaf6fc8d46bfd3c194d9d3b94"
+
+[update]
+[update.curseforge]
+file-id = 9066267
+project-id = 1549447

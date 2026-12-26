@@ -1,0 +1,13 @@
+name = "flourish-neoforge-21.1.0.jar"
+filename = "flourish-neoforge-21.1.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6563/663/flourish-neoforge-21.1.0.jar"
+hash-format = "sha1"
+hash = "d2ea75ab788cf334cbd76e563edbdb6ab2cb2cf6"
+
+[update]
+[update.curseforge]
+file-id = 6563663
+project-id = 332831

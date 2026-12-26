@@ -1,0 +1,13 @@
+name = "create-enchantment-industry-2.4.2.jar"
+filename = "create-enchantment-industry-2.4.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8241/347/create-enchantment-industry-2.4.2.jar"
+hash-format = "sha1"
+hash = "4ad5c181c805a548e15892500b07c0c0f88f0734"
+
+[update]
+[update.curseforge]
+file-id = 8241347
+project-id = 688768

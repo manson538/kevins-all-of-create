@@ -1,0 +1,13 @@
+name = "gardens-of-the-dead-neoforge-5.0.2.jar"
+filename = "gardens-of-the-dead-neoforge-5.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lg1TPRFm/versions/YfbXE0Lc/gardens-of-the-dead-neoforge-5.0.2.jar"
+hash-format = "sha1"
+hash = "a53907122062aa7c12a99f9ee3fffe03acba62f3"
+
+[update]
+[update.modrinth]
+mod-id = "lg1TPRFm"
+version = "YfbXE0Lc"

@@ -1,0 +1,13 @@
+name = "IrisAdditions-1.1.1-mc1.21.1-neoforge.jar"
+filename = "IrisAdditions-1.1.1-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10019/456/IrisAdditions-1.1.1-mc1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "5356a9c521ea33ea18b13831158e5ce5ae63bb34"
+
+[update]
+[update.curseforge]
+file-id = 10019456
+project-id = 1837766

@@ -1,0 +1,13 @@
+name = "CreateFastSchematicCannon-2.6.3-neoforge-1.21.1.jar"
+filename = "CreateFastSchematicCannon-2.6.3-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9882/715/CreateFastSchematicCannon-2.6.3-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "3ce89f90d1733c4a93044ef875b3f57534556ab2"
+
+[update]
+[update.curseforge]
+file-id = 9882715
+project-id = 1352204

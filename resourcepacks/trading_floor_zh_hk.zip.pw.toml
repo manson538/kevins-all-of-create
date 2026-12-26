@@ -1,0 +1,13 @@
+name = "trading_floor_zh_hk.zip"
+filename = "trading_floor_zh_hk.zip"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/7596/607/trading_floor_zh_hk.zip"
+hash-format = "sha1"
+hash = "106ee82ae706d66b96277371bbfa307e14936703"
+
+[update]
+[update.curseforge]
+file-id = 7596607
+project-id = 1457748

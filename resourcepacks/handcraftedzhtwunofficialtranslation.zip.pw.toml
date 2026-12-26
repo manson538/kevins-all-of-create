@@ -1,0 +1,13 @@
+name = "handcraftedzhtwunofficialtranslation.zip"
+filename = "handcraftedzhtwunofficialtranslation.zip"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/5113/190/handcraftedzhtwunofficialtranslation.zip"
+hash-format = "sha1"
+hash = "0da33283e62de4947cc93b28253848e704b921bb"
+
+[update]
+[update.curseforge]
+file-id = 5113190
+project-id = 975575

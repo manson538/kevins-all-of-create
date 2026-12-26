@@ -1,0 +1,13 @@
+name = "autumnity-1.21.1-6.1.1.jar"
+filename = "autumnity-1.21.1-6.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cRh6MJ6n/versions/5Jti2DJf/autumnity-1.21.1-6.1.1.jar"
+hash-format = "sha1"
+hash = "a112dfb99858b23e59d4a9180ac2767366b4ee7b"
+
+[update]
+[update.modrinth]
+mod-id = "cRh6MJ6n"
+version = "5Jti2DJf"

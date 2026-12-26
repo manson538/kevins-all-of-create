@@ -1,0 +1,13 @@
+name = "villagespawnpoint-1.21.1-6.1.jar"
+filename = "villagespawnpoint-1.21.1-6.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KplTt9Ku/versions/VXApkWmo/villagespawnpoint-1.21.1-6.1.jar"
+hash-format = "sha1"
+hash = "529f400f31d7027b6fc2f7e7f9f2d01eae1a1be0"
+
+[update]
+[update.modrinth]
+mod-id = "KplTt9Ku"
+version = "VXApkWmo"

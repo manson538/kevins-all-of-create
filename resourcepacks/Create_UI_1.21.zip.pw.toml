@@ -1,0 +1,13 @@
+name = "Create_UI_1.21.zip"
+filename = "Create_UI_1.21.zip"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/6475/177/Create_UI_1.21.zip"
+hash-format = "sha1"
+hash = "44dff110d3d0df8cf3d695a135782a5e21e2c238"
+
+[update]
+[update.curseforge]
+file-id = 6475177
+project-id = 938959

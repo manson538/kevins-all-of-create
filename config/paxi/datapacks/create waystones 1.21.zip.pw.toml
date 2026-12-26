@@ -1,0 +1,13 @@
+name = "create waystones 1.21.zip"
+filename = "create waystones 1.21.zip"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6476/653/create%20waystones%201.21.zip"
+hash-format = "sha1"
+hash = "5fa35f818440c0edd74c35885618c64d5abe5719"
+
+[update]
+[update.curseforge]
+file-id = 6476653
+project-id = 1146995

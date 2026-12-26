@@ -1,0 +1,13 @@
+name = "charcoal_to_coal_1.21.zip"
+filename = "charcoal_to_coal_1.21.zip"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7585/727/charcoal_to_coal_1.21.zip"
+hash-format = "sha1"
+hash = "3924acfb5af8cb41f83f37105ba40557c126adbc"
+
+[update]
+[update.curseforge]
+file-id = 7585727
+project-id = 978589

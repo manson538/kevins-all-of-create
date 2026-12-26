@@ -1,0 +1,13 @@
+name = "despawntweaks-neoforge-1.0.0-1.21.1.jar"
+filename = "despawntweaks-neoforge-1.0.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6145/369/despawntweaks-neoforge-1.0.0-1.21.1.jar"
+hash-format = "sha1"
+hash = "e85b18cbb8dffd7e6920002c572f52c1de87c794"
+
+[update]
+[update.curseforge]
+file-id = 6145369
+project-id = 1191080

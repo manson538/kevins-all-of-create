@@ -1,0 +1,13 @@
+name = "Create_Easy_Stone_Generators_ No_Obsidian_Gen.zip"
+filename = "Create_Easy_Stone_Generators_ No_Obsidian_Gen.zip"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7537/707/Create_Easy_Stone_Generators_%20No_Obsidian_Gen.zip"
+hash-format = "sha1"
+hash = "a9b0e8048e1721ec1ec8b83dc3c831c1650ec678"
+
+[update]
+[update.curseforge]
+file-id = 7537707
+project-id = 1446673

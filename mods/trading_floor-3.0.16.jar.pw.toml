@@ -1,0 +1,13 @@
+name = "trading_floor-3.0.16.jar"
+filename = "trading_floor-3.0.16.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7625/579/trading_floor-3.0.16.jar"
+hash-format = "sha1"
+hash = "7be6d8b24f3120fa6a2520c32a2e6c8c4254322c"
+
+[update]
+[update.curseforge]
+file-id = 7625579
+project-id = 1102591
