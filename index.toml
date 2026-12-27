@@ -1569,6 +1569,558 @@ file = "config/paxi/resourcepack_load_order.json"
 hash = "d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293"
 
 [[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/lang/en_us.json"
+hash = "d8ca93d6877f63cda12de4f33b09840b590e9b99c3611f98217a6f709770a0fb"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_aspen_brigg.json"
+hash = "cd1924fdb6b98c3384f434930d77e248769f2050f9232944eef50a10fd4046cf"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_aspen_caravel.json"
+hash = "5753868c0ec5e48dda8cf0dd404f48f13b93b7951444948a1653a611694fa1e1"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_aspen_cog.json"
+hash = "bbcc295dd58b455ed82fb0a8e9657b39430848ee2a157aa3339bf38739fa76c4"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_aspen_dhow.json"
+hash = "90c65085188ef76bd4730e74484dd6312144a168f858452a737de65c99fe1bc1"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_aspen_drakkar.json"
+hash = "8b1447705a5c0ad81468b67accd467e8b5d30c766d292d6f8d44dd5475f0e74b"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_aspen_galleon.json"
+hash = "ec5ece8e69f5b077ed460daf7aa1fb26507437651210daba12d45a615ddef418"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_aspen_galley.json"
+hash = "d78ac2db0944e6c87a0c4ee14c4391db2c6092314034281331db54340f007364"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_grimwood_brigg.json"
+hash = "5fd824bbd7517c35acfbe87ffcb35c3c4dc8c09a185d7dc52f4d34786bd89958"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_grimwood_caravel.json"
+hash = "3eebbc3dbd4ea4e7d4aec631171f532d553482f8da388a3e2d935891f9737b6e"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_grimwood_cog.json"
+hash = "85079c97f7f3e72c4624b5a552d2e86b7f6132528cac999c5a73e84213ecb836"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_grimwood_dhow.json"
+hash = "0160aa79a25216bf6a21d4b5a6df739cc51121fdbc13925ec68a89aeb6476ee4"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_grimwood_drakkar.json"
+hash = "3cec01fcf3024ed8eb9a4429a80c60bd5e63b69ff778a997c91a072063a18677"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_grimwood_galleon.json"
+hash = "e15c89556a1621f8c13a416405c492511bd255639803a98dff4faf8e8d966656"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_grimwood_galley.json"
+hash = "a6e66777102c2abc8bfb8cd220a297a74b4855fdd177ef8cad6ea2aa0fb797a2"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_kousa_brigg.json"
+hash = "10b2fd984a5b85bdc83f8b22ab5016328dfad7ca9002557362d084cde1a503a4"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_kousa_caravel.json"
+hash = "8a83b9c435d53d92bb13376eaa9100d0b3fe9e90b3c65210b7d74ac826c7c23d"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_kousa_cog.json"
+hash = "d23cc9633c26139c88699cae69199ccc5a5bf9bb00ff20c040b5c935677c9ba6"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_kousa_dhow.json"
+hash = "bed084ded2f14465f12f5e18fac34f3c1cfd724ff6438602cf0492b9945b2fbe"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_kousa_drakkar.json"
+hash = "afe59149389388b36c7a342a4ee47ad23f0d681aaec927cf13e39aad540dcd59"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_kousa_galleon.json"
+hash = "9c385be3161341fe2a253bfe2ccf80c97f4f402a2e0b29db965d33205608c005"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_kousa_galley.json"
+hash = "f244c968e1a9b81c9ffc6c8f8649025683bf62d07c911bd12200ad729b85f226"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_laurel_brigg.json"
+hash = "046f016b95ec221f9d665cfc07187c60c85c9fd7998c717157d7e68efea6075d"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_laurel_caravel.json"
+hash = "f1b3e209d39d96332687a8a9d5020ef670fb5b6c5735e983fc30951b7fe49abb"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_laurel_cog.json"
+hash = "c940d0a1efedd6ae3b8d0070e16bb4536fe00080440b16ab345317e2ddf28ffb"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_laurel_dhow.json"
+hash = "fa6668a7624b92af8e9d1db06d20b4ef4158e0297d51a42d78c03766cca29e66"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_laurel_drakkar.json"
+hash = "ea02c3b84453530d3a9054f7a54818337a6890cff1de021a6748288aa034b9ac"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_laurel_galleon.json"
+hash = "59784f98445fec839fd966adf7a1581b484b7b606d1125322803610b4cce6351"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_laurel_galley.json"
+hash = "d13e2be5ce71ee6e14c9276852e843c6da55dbb7fb357ccef0b5225a3e2bd73c"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_morado_brigg.json"
+hash = "a54d7fbfc38dbb4ec587fe8851621f4619b4ffe05a00f4b78934bc05b3fbf35b"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_morado_caravel.json"
+hash = "95546b9ec5a7ed4399894e35e796f00cf4856ced5d32f83f93c2d7a3441e236c"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_morado_cog.json"
+hash = "3a750a1cfbfd214d57d24bd0cb8b353ce017b136973d8a37a858b5373f58e687"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_morado_dhow.json"
+hash = "29b60900a962821f6da25046db3f1d3ab0fca6449a484971b1d3009fd6d2787c"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_morado_drakkar.json"
+hash = "7d68c22204282d19675e9658fd12df74bd4f0f57bd8d361d0de7284018e56634"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_morado_galleon.json"
+hash = "3a71fc121d1b899316c2b800485046bc98f35bddc9549c5f04d035922f81400d"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_morado_galley.json"
+hash = "c17429ad305e1879be5c8314ee4029ee2e7774783a61fd6f2f4084d930c4de75"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_rosewood_brigg.json"
+hash = "c7bba042d765f891fb61cee20e86ece1737a8c34f21f3b8c7acc6744c2e499cf"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_rosewood_caravel.json"
+hash = "f2f9b9ee3c9aa206db5871128f9c2567e67b1f4fd10c275a995f90fd15526b62"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_rosewood_cog.json"
+hash = "024af58d0aaa8539415f584e865f717f8d8176d265ac12b07250c3c45326073e"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_rosewood_dhow.json"
+hash = "100584ceda5ec5236780532f64988c5e3404758bb6e0017bd2f786155f0ebec8"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_rosewood_drakkar.json"
+hash = "c1d5872d4e0177340e46058a87d7dfe6056ae2ff24fd05079d491fd54ea5d747"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_rosewood_galleon.json"
+hash = "4fff72ef9848aad30f70e10e2e1bca84e44e02a9adf7c8e91719614d516cb778"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_rosewood_galley.json"
+hash = "8e48ba90cf40c96e8049e3eaa27b93e02f1aa236b819aef675bc5070654ca97c"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_yucca_brigg.json"
+hash = "d9401c57e96e85dae541e4a438a7d7e4f1b49b29e7467889b6836545ed478f3b"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_yucca_caravel.json"
+hash = "fd7b95e835d115cdd344ee8caf9e5196a87b348f99b3dae507a4a64aeedfa77a"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_yucca_cog.json"
+hash = "47723fa8711198c16357d6b0ea7078ced8b81bf59783493feff30b0c1d648bdd"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_yucca_dhow.json"
+hash = "6da5821c2aac4d4deda007129259446d5a9aa298028817cb1ed6e7bd653f0847"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_yucca_drakkar.json"
+hash = "4d673dc06a657f16ca5240e00bfb3ca47d82a568cbbc2262d79dc496fbb47d74"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_yucca_galleon.json"
+hash = "4d6b11fc9acad4a8e140119972f31c8be88d52f2b3a54bbb285508018c081483"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/atmospheric_yucca_galley.json"
+hash = "20d3f812065d91e15af553e6f60f603b1681f96a9daf8e6927fcebf2623c8e50"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/autumnity_maple_brigg.json"
+hash = "d9401c57e96e85dae541e4a438a7d7e4f1b49b29e7467889b6836545ed478f3b"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/autumnity_maple_caravel.json"
+hash = "fd7b95e835d115cdd344ee8caf9e5196a87b348f99b3dae507a4a64aeedfa77a"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/autumnity_maple_cog.json"
+hash = "47723fa8711198c16357d6b0ea7078ced8b81bf59783493feff30b0c1d648bdd"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/autumnity_maple_dhow.json"
+hash = "6da5821c2aac4d4deda007129259446d5a9aa298028817cb1ed6e7bd653f0847"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/autumnity_maple_drakkar.json"
+hash = "4d673dc06a657f16ca5240e00bfb3ca47d82a568cbbc2262d79dc496fbb47d74"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/autumnity_maple_galleon.json"
+hash = "4d6b11fc9acad4a8e140119972f31c8be88d52f2b3a54bbb285508018c081483"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/autumnity_maple_galley.json"
+hash = "20d3f812065d91e15af553e6f60f603b1681f96a9daf8e6927fcebf2623c8e50"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/boatload_crimson_brigg.json"
+hash = "a54d7fbfc38dbb4ec587fe8851621f4619b4ffe05a00f4b78934bc05b3fbf35b"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/boatload_crimson_caravel.json"
+hash = "95546b9ec5a7ed4399894e35e796f00cf4856ced5d32f83f93c2d7a3441e236c"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/boatload_crimson_cog.json"
+hash = "3a750a1cfbfd214d57d24bd0cb8b353ce017b136973d8a37a858b5373f58e687"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/boatload_crimson_dhow.json"
+hash = "29b60900a962821f6da25046db3f1d3ab0fca6449a484971b1d3009fd6d2787c"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/boatload_crimson_drakkar.json"
+hash = "7d68c22204282d19675e9658fd12df74bd4f0f57bd8d361d0de7284018e56634"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/boatload_crimson_galleon.json"
+hash = "3a71fc121d1b899316c2b800485046bc98f35bddc9549c5f04d035922f81400d"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/boatload_crimson_galley.json"
+hash = "c17429ad305e1879be5c8314ee4029ee2e7774783a61fd6f2f4084d930c4de75"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/boatload_warped_brigg.json"
+hash = "10b2fd984a5b85bdc83f8b22ab5016328dfad7ca9002557362d084cde1a503a4"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/boatload_warped_caravel.json"
+hash = "8a83b9c435d53d92bb13376eaa9100d0b3fe9e90b3c65210b7d74ac826c7c23d"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/boatload_warped_cog.json"
+hash = "d23cc9633c26139c88699cae69199ccc5a5bf9bb00ff20c040b5c935677c9ba6"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/boatload_warped_dhow.json"
+hash = "bed084ded2f14465f12f5e18fac34f3c1cfd724ff6438602cf0492b9945b2fbe"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/boatload_warped_drakkar.json"
+hash = "afe59149389388b36c7a342a4ee47ad23f0d681aaec927cf13e39aad540dcd59"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/boatload_warped_galleon.json"
+hash = "9c385be3161341fe2a253bfe2ccf80c97f4f402a2e0b29db965d33205608c005"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/boatload_warped_galley.json"
+hash = "f244c968e1a9b81c9ffc6c8f8649025683bf62d07c911bd12200ad729b85f226"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/caverns_and_chasms_azalea_brigg.json"
+hash = "10b2fd984a5b85bdc83f8b22ab5016328dfad7ca9002557362d084cde1a503a4"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/caverns_and_chasms_azalea_caravel.json"
+hash = "8a83b9c435d53d92bb13376eaa9100d0b3fe9e90b3c65210b7d74ac826c7c23d"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/caverns_and_chasms_azalea_cog.json"
+hash = "d23cc9633c26139c88699cae69199ccc5a5bf9bb00ff20c040b5c935677c9ba6"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/caverns_and_chasms_azalea_dhow.json"
+hash = "bed084ded2f14465f12f5e18fac34f3c1cfd724ff6438602cf0492b9945b2fbe"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/caverns_and_chasms_azalea_drakkar.json"
+hash = "afe59149389388b36c7a342a4ee47ad23f0d681aaec927cf13e39aad540dcd59"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/caverns_and_chasms_azalea_galleon.json"
+hash = "9c385be3161341fe2a253bfe2ccf80c97f4f402a2e0b29db965d33205608c005"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/caverns_and_chasms_azalea_galley.json"
+hash = "f244c968e1a9b81c9ffc6c8f8649025683bf62d07c911bd12200ad729b85f226"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_pine_brigg.json"
+hash = "cd1924fdb6b98c3384f434930d77e248769f2050f9232944eef50a10fd4046cf"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_pine_caravel.json"
+hash = "5753868c0ec5e48dda8cf0dd404f48f13b93b7951444948a1653a611694fa1e1"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_pine_cog.json"
+hash = "bbcc295dd58b455ed82fb0a8e9657b39430848ee2a157aa3339bf38739fa76c4"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_pine_dhow.json"
+hash = "90c65085188ef76bd4730e74484dd6312144a168f858452a737de65c99fe1bc1"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_pine_drakkar.json"
+hash = "8b1447705a5c0ad81468b67accd467e8b5d30c766d292d6f8d44dd5475f0e74b"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_pine_galleon.json"
+hash = "ec5ece8e69f5b077ed460daf7aa1fb26507437651210daba12d45a615ddef418"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_pine_galley.json"
+hash = "d78ac2db0944e6c87a0c4ee14c4391db2c6092314034281331db54340f007364"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_plum_brigg.json"
+hash = "2c5ddf49eb142142967cd502fbd8ab2b139e61484465e1cf29edbbacd10e26c1"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_plum_caravel.json"
+hash = "9f7b96349eb4d28f887a8bd1a229094454074716235126384e6666ad8365f9bd"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_plum_cog.json"
+hash = "7475b2fb9ab49885d93a7e61056d50331984fe3986f723b276c8a4bf1dd7a163"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_plum_dhow.json"
+hash = "5512b6fad83de0125af7bb56e492f14e152050f673b72d58dc77ae14f6784a59"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_plum_drakkar.json"
+hash = "978a49a2b04533c4961ef2f8aad0365578ed27c7566bf4b5316b52bf5ae45c5e"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_plum_galleon.json"
+hash = "de02f310dccff7be82b8393c86330271a7c3093ade4b1bcb7ff5d909ff86cc8e"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_plum_galley.json"
+hash = "26616e50fa92333f7c67b5af7f4b1655e885f9d173980fcdaf02517c6bd69249"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_willow_brigg.json"
+hash = "1fbd95062ca7679da0f6afe670864941c318457ec32b4727b15a1d00e1cc4be7"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_willow_caravel.json"
+hash = "8d9851dd2d74560f5136eabb5b2e28dd30c313e8d7cfdc41282cd3eb16a9207a"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_willow_cog.json"
+hash = "a0d3e46614ad69871b57812ce932573234b16d1b3d2f7a79ac5ac5a50696c6e2"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_willow_dhow.json"
+hash = "be82185638e843d86d61374ebccb3b8eb1754d0bcd5c420cde402fc045621642"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_willow_drakkar.json"
+hash = "5ac4d610c99fd358644df54eaa8051641bc6eefacd1bbe81a10771e450713caf"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_willow_galleon.json"
+hash = "8380cd63a2b2c472725080c01c705b544655642c58fa71247ab4e3af5b4d8106"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_willow_galley.json"
+hash = "483231dea1523a74cd1018d3ca90a674ee164accb87ec7feb1c09619f0764f59"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_wisteria_brigg.json"
+hash = "ece018f6ef45f662333c4a0cb0074f3299e5cd583f7168a5686eb0917ed7761e"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_wisteria_caravel.json"
+hash = "7e421b6e316acf5ff3884a66cef4039d62f9d6d59276bdc1eb05372e644ac920"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_wisteria_cog.json"
+hash = "d1bdf2eed126b2ef6f32fa919536726693693bca35ddbbd9a85aa834f9ecb275"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_wisteria_dhow.json"
+hash = "396d9a5556e1e85717054cb1b3d5563f340c283c891a1186424550bbfa3c4708"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_wisteria_drakkar.json"
+hash = "ae7cdcddb5284f94a6923d1c795f8a1012699587fc58f0ef7c89104e3286e9fd"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_wisteria_galleon.json"
+hash = "1ced47c8c3dadbd7a4c87fbc361f3d320158535c7b01fc850463c21787a5a256"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/environmental_wisteria_galley.json"
+hash = "86c3e3ed6e1bacc6bab9648ec5b5aa7919aa72c7ded9664659372fa26d765b33"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/upgrade_aquatic_driftwood_brigg.json"
+hash = "c7bba042d765f891fb61cee20e86ece1737a8c34f21f3b8c7acc6744c2e499cf"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/upgrade_aquatic_driftwood_caravel.json"
+hash = "f2f9b9ee3c9aa206db5871128f9c2567e67b1f4fd10c275a995f90fd15526b62"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/upgrade_aquatic_driftwood_cog.json"
+hash = "024af58d0aaa8539415f584e865f717f8d8176d265ac12b07250c3c45326073e"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/upgrade_aquatic_driftwood_dhow.json"
+hash = "100584ceda5ec5236780532f64988c5e3404758bb6e0017bd2f786155f0ebec8"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/upgrade_aquatic_driftwood_drakkar.json"
+hash = "c1d5872d4e0177340e46058a87d7dfe6056ae2ff24fd05079d491fd54ea5d747"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/upgrade_aquatic_driftwood_galleon.json"
+hash = "4fff72ef9848aad30f70e10e2e1bca84e44e02a9adf7c8e91719614d516cb778"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/upgrade_aquatic_driftwood_galley.json"
+hash = "8e48ba90cf40c96e8049e3eaa27b93e02f1aa236b819aef675bc5070654ca97c"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/upgrade_aquatic_river_brigg.json"
+hash = "c7bba042d765f891fb61cee20e86ece1737a8c34f21f3b8c7acc6744c2e499cf"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/upgrade_aquatic_river_caravel.json"
+hash = "f2f9b9ee3c9aa206db5871128f9c2567e67b1f4fd10c275a995f90fd15526b62"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/upgrade_aquatic_river_cog.json"
+hash = "024af58d0aaa8539415f584e865f717f8d8176d265ac12b07250c3c45326073e"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/upgrade_aquatic_river_dhow.json"
+hash = "100584ceda5ec5236780532f64988c5e3404758bb6e0017bd2f786155f0ebec8"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/upgrade_aquatic_river_drakkar.json"
+hash = "c1d5872d4e0177340e46058a87d7dfe6056ae2ff24fd05079d491fd54ea5d747"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/upgrade_aquatic_river_galleon.json"
+hash = "4fff72ef9848aad30f70e10e2e1bca84e44e02a9adf7c8e91719614d516cb778"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/models/item/upgrade_aquatic_river_galley.json"
+hash = "8e48ba90cf40c96e8049e3eaa27b93e02f1aa236b819aef675bc5070654ca97c"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/textures/entity/ship/atmospheric/aspen.png"
+hash = "10a21470ff5f9771b95eced7c6cf07e0b563ecf8423246f32324b7dacf431daa"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/textures/entity/ship/atmospheric/grimwood.png"
+hash = "75353e13072924ee9b683586e889613afa414937250b49746b4115c58b2c8154"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/textures/entity/ship/atmospheric/kousa.png"
+hash = "cc069d2c7155b26f59015c0035e5b805c7044c4233b34c7f70025267d1ba5eb6"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/textures/entity/ship/atmospheric/laurel.png"
+hash = "7d6f77dea9f2124dca2b9c1dce4b624720a1d4b2336091f15496cc2cbb50a2c2"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/textures/entity/ship/atmospheric/morado.png"
+hash = "25478a4b207cc9242e6c524c0ae9a885bc89b496f4c5823de02ba40550c14531"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/textures/entity/ship/atmospheric/rosewood.png"
+hash = "2a812100c9a3ce1964fee0453c9a49d1537eca0789bdff0a82ce11a8899966fa"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/textures/entity/ship/atmospheric/yucca.png"
+hash = "7a914773e3f755d6b5bc49aaf65bac35c114bbebf0f0aec38d822cc9a0b7886f"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/textures/entity/ship/autumnity/maple.png"
+hash = "2af478af55a63311e296cc619572c8d6d948804eaacac565bc8fc5f62ecc7e29"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/textures/entity/ship/boatload/crimson.png"
+hash = "8731f784cec6e7eac70c450381efc7cd3c002aa379a81b0ef11191f0ddfa05aa"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/textures/entity/ship/boatload/warped.png"
+hash = "0661465d65d7ff6b079eafab0476afe8c5a2f2f385bb4b0c0493424656509e7f"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/textures/entity/ship/caverns_and_chasms/azalea.png"
+hash = "5be14539bf985b79001de402aa6ccd88798c4a3b863a3802d1f0ff41fe5ea402"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/textures/entity/ship/environmental/pine.png"
+hash = "50f6246fe35d60deae6f6b3bc5b63f8a2882ed27f3da70575008df202978e1de"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/textures/entity/ship/environmental/plum.png"
+hash = "d9cf8c5e9d3fb1f15a2bad83a07f5aa2ffdbeb431eda72ffd4c30142ef17564f"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/textures/entity/ship/environmental/willow.png"
+hash = "e59f4d0074d3ae55d8ed8d148b44ec35050d528becfbfe86cecdadf6e55fa23f"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/textures/entity/ship/environmental/wisteria.png"
+hash = "843c279f216a761abee2b82d9e240cdd717bbc5520195b1239277ff379cbd490"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/textures/entity/ship/upgrade_aquatic/driftwood.png"
+hash = "812e2065939f40642e0a45c2458431374d40cd382d94a6d23162ace0428d601a"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/textures/entity/ship/upgrade_aquatic/river.png"
+hash = "3ce8b1f84bb35e4f6153ddf3c866e8710bcb713ffcba93d709da7aad72c7ea59"
+
+[[files]]
+file = "config/paxi/resourcepacks/smallships-hout/pack.mcmeta"
+hash = "9e0987c94534bea0ad9e80f5b66c7c7f13c8fbf2799dfdf5a87824037f5b6402"
+
+[[files]]
 file = "config/personality-client.toml"
 hash = "4914ed73725014e766419815b7b4203e695d356309d6359b61a34fdad97be445"
 
