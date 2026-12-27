@@ -665,6 +665,10 @@ file = "config/drivebywiretypewriter-client.toml"
 hash = "86b2c763cf31b12599805a47435a99876fe8a54c99f5ff22553d323e154f099e"
 
 [[files]]
+file = "config/dynamicvillage/professions/bierman.json"
+hash = "84d4176c53b0ca10724dc677015c0ea33142e2ab32a25a817fe8dc5c2a796002"
+
+[[files]]
 file = "config/dynamicwaters-common.toml"
 hash = "217bede93cf99c417316ce2c84a50eb8fa14ae76fa8cef26debf3583692a360d"
 
@@ -1567,6 +1571,66 @@ hash = "13da07fe3c9dda9ca7344d3e02ed9e78686e5fca593507b57ef046825a726949"
 [[files]]
 file = "config/paxi/resourcepack_load_order.json"
 hash = "d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293"
+
+[[files]]
+file = "config/paxi/resourcepacks/klok/assets/bakskamp/lang/en_us.json"
+hash = "5038ab34cca011879f36f6b0f678c294251432272478893b4d7b7193de51b92f"
+
+[[files]]
+file = "config/paxi/resourcepacks/klok/assets/bakskamp/lang/nl_nl.json"
+hash = "5038ab34cca011879f36f6b0f678c294251432272478893b4d7b7193de51b92f"
+
+[[files]]
+file = "config/paxi/resourcepacks/klok/assets/bakskamp/textures/entity/jan/extra.png"
+hash = "a00474e7e5a0623168aba52173acfd7854f8acb55e8ec155842acbf08b987e3c"
+
+[[files]]
+file = "config/paxi/resourcepacks/klok/assets/bakskamp/textures/entity/jan/klok_can.png"
+hash = "7bd8c7fab323499c2717a866a3318ad34f50856b1e9aa2ea4c8e753acdb21e0f"
+
+[[files]]
+file = "config/paxi/resourcepacks/klok/assets/bakskamp/textures/entity/jan/krat.png"
+hash = "53ac0aad10a8f5c1165c1c1de0439ca723216434788a37ef6ed3f10db1817ee2"
+
+[[files]]
+file = "config/paxi/resourcepacks/klok/assets/bakskamp/textures/entity/villager/profession/bierman.png"
+hash = "292fb0b23d8d6a75dfa5cae2c0438c8a0d6f6322d35e7169b3509fe8f1f97ddf"
+
+[[files]]
+file = "config/paxi/resourcepacks/klok/assets/bakskamp/textures/entity/villager/profession/bierman.png.mcmeta"
+hash = "5e0220f4d1632e9f1a9397f4601e42e891e221c65998e6b71f3b463f6fdbe7a4"
+
+[[files]]
+file = "config/paxi/resourcepacks/klok/assets/create_alcoholic_beverages/lang/en_us.json"
+hash = "b8801ea74056686cafb72be1bf6e23ef96730553b2bb15199139d13568dd2267"
+
+[[files]]
+file = "config/paxi/resourcepacks/klok/assets/create_alcoholic_beverages/lang/nl_nl.json"
+hash = "b8801ea74056686cafb72be1bf6e23ef96730553b2bb15199139d13568dd2267"
+
+[[files]]
+file = "config/paxi/resourcepacks/klok/assets/create_alcoholic_beverages/models/item/beerbottle.json"
+hash = "0047e6a57c5b5267c8ec683abff7d3f5a4659dbd15cff5b2ab6d47bc2549f986"
+
+[[files]]
+file = "config/paxi/resourcepacks/klok/assets/create_alcoholic_beverages/textures/item/klok_can.png"
+hash = "7bd8c7fab323499c2717a866a3318ad34f50856b1e9aa2ea4c8e753acdb21e0f"
+
+[[files]]
+file = "config/paxi/resourcepacks/klok/assets/minecraft/optifine/cem/villager.jem"
+hash = "3c3fa9a2cc6d6b70a58181325eeddc5f54eebc6a896613f1f11004e0d634c7e5"
+
+[[files]]
+file = "config/paxi/resourcepacks/klok/assets/minecraft/optifine/cem/villager.properties"
+hash = "ba8460f7e94557da3fbc78b2cc082eb0cd51db413e295a86c541f60de1094fbd"
+
+[[files]]
+file = "config/paxi/resourcepacks/klok/assets/minecraft/optifine/cem/villager2.jem"
+hash = "1a5f2b418d1c350af12216d5b979484855da3eec68cf0a8e0c5782443cda1920"
+
+[[files]]
+file = "config/paxi/resourcepacks/klok/pack.mcmeta"
+hash = "394b1313642732f778d90cf3811a498e5834bcbcf816480c532a113231fafaec"
 
 [[files]]
 file = "config/paxi/resourcepacks/smallships-hout/assets/smallships/lang/en_us.json"
@@ -3813,6 +3877,11 @@ metafile = true
 [[files]]
 file = "mods/immersive_aircraft-neoforge-1.7.0+1.21.1.jar.pw.toml"
 hash = "5fc943cf657694eef8899360dce7b34ebc2654e0ae8921b8a34b4858945cd64d"
+metafile = true
+
+[[files]]
+file = "mods/immersive_paintings-neoforge-1.21.1-0.8.3.jar.pw.toml"
+hash = "99fc12b80462ceb1e58922df909e2b5ad92c0421403e8ffdf554d16dd3dacd7d"
 metafile = true
 
 [[files]]
