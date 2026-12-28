@@ -1454,7 +1454,7 @@ hash = "d5e9999392e13549752157c6cb574c761cd323414d8eda96b31bfc6c42f98d25"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "0cfa0f08ded7d65dfb360d06c6df1d280193e3190229591896348c3fd378980b"
+hash = "9346ee7b4e245d0e8a1ede93cab2bf1ac50a4c1bc59eb99ebdfd72b307e67cc4"
 
 [[files]]
 file = "config/savage_and_ravage-client.toml"
@@ -1674,7 +1674,7 @@ hash = "7d856d3f9655abc661ac67b450a0c956bbf80323786b407301fbdca02d2c5b8b"
 
 [[files]]
 file = "configureddefaults/options.txt"
-hash = "494038a0b72acb7f7c121652fe5ff7563d333b0a87041abeb92525217a974329"
+hash = "23de8ab4d0e444ff656dc91fe04c7af2acd3669b37605e18458d99de837692ee"
 
 [[files]]
 file = "mods/AI-Improvements-1.20-0.5.2.jar.pw.toml"
@@ -3400,6 +3400,10 @@ metafile = true
 file = "resourcepacks/handcraftedzhtwunofficialtranslation.zip.pw.toml"
 hash = "79f739053fc272b2b2862b83d71521e12be5ffd6369cfbc3782049abe28371d1"
 metafile = true
+
+[[files]]
+file = "resourcepacks/klok.zip"
+hash = "34514898a63d0af6d9424224d4e03d755adfdd1e9eaf0fb0738f8fed8eb9eefa"
 
 [[files]]
 file = "resourcepacks/trading_post_ZH_CN.zip.pw.toml"

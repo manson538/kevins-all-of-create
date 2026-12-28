@@ -27,6 +27,11 @@
     "force_compatible": true
   },
   "pack_overrides": {
+    "file/klok.zip": {
+      "required": true,
+      "default_position": "top",
+      "force_compatible": true
+    },
     "quark:emote_resources": {
       "hidden": true
     },

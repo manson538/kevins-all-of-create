@@ -42,7 +42,7 @@ ao:true
 prioritizeChunkUpdates:0
 biomeBlendRadius:2
 renderClouds:"true"
-resourcePacks:["vanilla","mod_resources","file/CU - 3d Wrench.zip","file/Create Immersive Aircrafts Resource Pack 1.20.1 - 2.0.zip","file/PlainTextDreamDesires.zip","file/Create_Style_Hopper_24_5_29.zip","file/Fancy, GUI Overhaul v0.1.2.8.zip","file/Stay_True_1.20.zip","file/NoBushyLeaves.zip","file/Create Touch-Ups v1.0.zip","Moonlight Mods Dynamic Assets","file/Create New Age Retexture 0.2.1.zip","file/createUIv2.zip","file/Create_FTBQuests.zip","file/AOC Resources.zip","file/waystones_1.20.zip","file/Create Simple Storage 2.1.zip","file/Icon Xaero\u0027s 1.21.zip","create_questing"]
+resourcePacks:["vanilla","mod_resources","file/CU - 3d Wrench.zip","file/Create Immersive Aircrafts Resource Pack 1.20.1 - 2.0.zip","file/PlainTextDreamDesires.zip","file/Create_Style_Hopper_24_5_29.zip","file/Fancy, GUI Overhaul v0.1.2.8.zip","file/Stay_True_1.20.zip","file/NoBushyLeaves.zip","file/Create Touch-Ups v1.0.zip","Moonlight Mods Dynamic Assets","file/Create New Age Retexture 0.2.1.zip","file/createUIv2.zip","file/Create_FTBQuests.zip","file/AOC Resources.zip","file/waystones_1.20.zip","file/Create Simple Storage 2.1.zip","file/Icon Xaero\u0027s 1.21.zip","create_questing","file/klok.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
