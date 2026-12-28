@@ -1,0 +1,13 @@
+name = "Nullscape"
+filename = "Nullscape_1.20.x_v1.2.8.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5759/138/Nullscape_1.20.x_v1.2.8.jar"
+hash-format = "sha1"
+hash = "e4afd980e788f1861d8a8263bc700312667df977"
+
+[update]
+[update.curseforge]
+file-id = 5759138
+project-id = 570354

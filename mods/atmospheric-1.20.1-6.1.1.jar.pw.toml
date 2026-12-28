@@ -1,0 +1,13 @@
+name = "Atmospheric"
+filename = "atmospheric-1.20.1-6.1.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6393/127/atmospheric-1.20.1-6.1.1.jar"
+hash-format = "sha1"
+hash = "9a655ae0953d0205c10315560466779228c08b18"
+
+[update]
+[update.curseforge]
+file-id = 6393127
+project-id = 362393

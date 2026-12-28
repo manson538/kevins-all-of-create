@@ -1,2 +1,4 @@
+
 [general]
-	warning_shown = false
+	warning_shown = true
+

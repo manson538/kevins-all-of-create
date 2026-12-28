@@ -1,3 +1,4 @@
+
 [keybindings]
 	#If true, crawling will be toggled on or off instead of the keybinding being held down
 	toggleCrawl = false
@@ -16,12 +17,10 @@
 		#If the armor model should be deflated using the inner and outer armor deformations
 		"Deflate armor model" = true
 		#The CubeDeformation for the inner (leggings) armor model - Vanilla is 0.5
-		# Default: 0.375
-		# Range: 0.0 ~ 2.0
+		#Range: 0.0 ~ 2.0
 		"Inner armor deformation" = 0.375
 		#The CubeDeformation for the outer armor model - Vanilla is 1.0
-		# Default: 0.625
-		# Range: 0.0 ~ 2.0
+		#Range: 0.0 ~ 2.0
 		"Outer armor deformation" = 0.625
 
 	[tweaks.villagers]
@@ -33,3 +32,4 @@
 	[tweaks.sheep]
 		#If Sheep should show their fur color beneath their coat, like in Bedrock edition
 		"Sheep fur overlay" = true
+

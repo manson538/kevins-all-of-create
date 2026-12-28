@@ -1,0 +1,13 @@
+name = "Create DnDesires plain text"
+filename = "PlainTextDreamDesires.zip"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/4908/161/PlainTextDreamDesires.zip"
+hash-format = "sha1"
+hash = "2c3e694a2bfa45af870c8448fbf2b39ad6e391c9"
+
+[update]
+[update.curseforge]
+file-id = 4908161
+project-id = 943893

@@ -1,0 +1,13 @@
+name = "Simplest Paxels"
+filename = "simplest_paxels-1.20.1-1.0.5.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6117/441/simplest_paxels-1.20.1-1.0.5.jar"
+hash-format = "sha1"
+hash = "f0c44d29330f8cbe99706d410c237d64e8573388"
+
+[update]
+[update.curseforge]
+file-id = 6117441
+project-id = 983683

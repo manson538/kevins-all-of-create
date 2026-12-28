@@ -1,3 +1,6 @@
+
+[paintings]
+
 	[paintings.painting_drops]
 		#If Paintings drop their variants when broken
 		"Paintings drop variants" = true
@@ -13,3 +16,4 @@
 		"Painting selector requires crouching" = false
 		#If the Painting selector can be opened while right-clicking the top or bottom face of a block
 		"Painting selector can open on blocks" = true
+

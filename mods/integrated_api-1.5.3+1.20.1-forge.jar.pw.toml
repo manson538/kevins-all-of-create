@@ -1,0 +1,13 @@
+name = "Integrated API"
+filename = "integrated_api-1.5.3+1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6369/317/integrated_api-1.5.3%2b1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "833ce48294c14129ef233b2a4ad86d8d622d0854"
+
+[update]
+[update.curseforge]
+file-id = 6369317
+project-id = 817709

@@ -1,0 +1,13 @@
+name = "Create: Ultimate Factory"
+filename = "create_ultimate_factory-2.2.2-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7354/918/create_ultimate_factory-2.2.2-forge-1.20.1.jar"
+hash-format = "sha1"
+hash = "ef8fe6a55a12f3bcb6c5e6101472cfbc7f3a16e6"
+
+[update]
+[update.curseforge]
+file-id = 7354918
+project-id = 978125

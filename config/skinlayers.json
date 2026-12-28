@@ -13,8 +13,6 @@
   "enableSkullsItems": true,
   "skullVoxelSize": 1.1,
   "fastRender": true,
-  "compatibilityMode": true,
-  "irisCompatibilityMode": false,
-  "applySodiumWorkaround": false,
+  "compatibilityMode": false,
   "firstPersonPixelScaling": 1.1
 }

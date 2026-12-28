@@ -1,0 +1,13 @@
+name = "Tooltip Overhaul"
+filename = "tooltipoverhaul-forge-1.20.1-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7357/419/tooltipoverhaul-forge-1.20.1-1.4.0.jar"
+hash-format = "sha1"
+hash = "144718a8920cc18d434dbc9bc1901bc50fff07ae"
+
+[update]
+[update.curseforge]
+file-id = 7357419
+project-id = 1327508

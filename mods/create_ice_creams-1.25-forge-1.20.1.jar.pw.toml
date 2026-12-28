@@ -1,0 +1,13 @@
+name = "Create: Ice & Creams"
+filename = "create_ice_creams-1.25-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6921/771/create_ice_creams-1.25-forge-1.20.1.jar"
+hash-format = "sha1"
+hash = "500a30e4e957563df6e53c6a4103ca290b09c307"
+
+[update]
+[update.curseforge]
+file-id = 6921771
+project-id = 1225603

@@ -1,0 +1,13 @@
+name = "Loot Integrations"
+filename = "lootintegrations-1.20.1-4.7.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6640/968/lootintegrations-1.20.1-4.7.jar"
+hash-format = "sha1"
+hash = "2aa541075b8e13480db4a8021482fbffb2132337"
+
+[update]
+[update.curseforge]
+file-id = 6640968
+project-id = 580689

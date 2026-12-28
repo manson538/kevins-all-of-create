@@ -1,5 +1,5 @@
 {
-  "optifine_limitRandomVariantGapsBy10": false,
+  "optifine_limitRandomVariantGapsBy10": true,
   "optifine_allowWeirdSkipsInTrueRandom": true,
   "optifine_preventBaseTextureInOptifineDirectory": true,
   "illegalPathSupportMode": "None",
@@ -26,7 +26,6 @@
   "debugLoggingMode": "None",
   "logTextureDataInitialization": false,
   "hideConfigButton": false,
-  "stackDebugPrinting": false,
   "configButtonLoc": "BOTTOM_RIGHT",
   "disableVanillaDirectoryVariantTextures": false,
   "use3DSkinLayerPatch": true,

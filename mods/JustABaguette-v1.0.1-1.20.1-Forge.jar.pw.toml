@@ -1,0 +1,13 @@
+name = "Just A Baguette"
+filename = "JustABaguette-v1.0.1-1.20.1-Forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/r2h8QLhN/versions/t3ZXvLJn/JustABaguette-v1.0.1-1.20.1-Forge.jar"
+hash-format = "sha1"
+hash = "b34e0d82a5d95457d18bc453fea5eff2417ab85e"
+
+[update]
+[update.modrinth]
+mod-id = "r2h8QLhN"
+version = "t3ZXvLJn"

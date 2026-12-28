@@ -1,0 +1,13 @@
+name = "Visuality: Reforged"
+filename = "visuality-forge-2.0.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/4684/840/visuality-forge-2.0.2.jar"
+hash-format = "sha1"
+hash = "1f0547f3ba508156cd4630bf793df464230e04f3"
+
+[update]
+[update.curseforge]
+file-id = 4684840
+project-id = 704256

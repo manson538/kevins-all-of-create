@@ -1,3 +1,4 @@
+
 ["Jetpack Height Restriction"]
 	brassJetpackMaxHeight = 28.0
 	andesiteJetpackMaxHeight = 18.0
@@ -23,7 +24,6 @@
 	enableImpactEnchant = true
 	enableGravityGunEnchant = true
 	enableHellfireEnchant = true
-	enableChunkEaterEnchant = false
 
 ["Drone Module"]
 	enableDrillDroneModule = true
@@ -31,3 +31,4 @@
 	enableMagnetDroneModule = true
 	enableVaultDroneModule = true
 	MagnetModuleBlockLimitation = false
+

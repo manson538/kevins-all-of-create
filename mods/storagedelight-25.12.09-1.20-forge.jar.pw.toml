@@ -1,0 +1,13 @@
+name = "Storage Delight (Forge & Neoforge)"
+filename = "storagedelight-25.12.09-1.20-forge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7313/534/storagedelight-25.12.09-1.20-forge.jar"
+hash-format = "sha1"
+hash = "7df2c44c5ca02e3d550b46d543143935f7c6748b"
+
+[update]
+[update.curseforge]
+file-id = 7313534
+project-id = 979761

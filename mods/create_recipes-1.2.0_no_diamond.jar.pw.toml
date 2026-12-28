@@ -1,0 +1,13 @@
+name = "cerate aditonal Create: Additional Recipes Redux"
+filename = "create_recipes-1.2.0 no diamond.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6022/93/create_recipes-1.2.0%20no%20diamond.jar"
+hash-format = "sha1"
+hash = "be3be5f8b2c0b23cb3d417eaa4f8f98414efee69"
+
+[update]
+[update.curseforge]
+file-id = 6022093
+project-id = 1165525

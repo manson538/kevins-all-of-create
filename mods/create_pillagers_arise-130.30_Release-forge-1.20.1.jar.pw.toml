@@ -1,0 +1,13 @@
+name = "Create: Pillager Arise"
+filename = "create_pillagers_arise-130.30 Release-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VT2rW2wr/versions/yWvOrs3e/create_pillagers_arise-130.30%20Release-forge-1.20.1.jar"
+hash-format = "sha1"
+hash = "d7c9a533f8497ff8ad83cd11df075b4fb72c0d56"
+
+[update]
+[update.modrinth]
+mod-id = "VT2rW2wr"
+version = "yWvOrs3e"

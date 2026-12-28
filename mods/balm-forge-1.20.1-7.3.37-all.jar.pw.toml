@@ -1,0 +1,13 @@
+name = "Balm"
+filename = "balm-forge-1.20.1-7.3.37-all.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7087/245/balm-forge-1.20.1-7.3.37-all.jar"
+hash-format = "sha1"
+hash = "bb7af11fd4bc2e76fce98f90c752279ae381b934"
+
+[update]
+[update.curseforge]
+file-id = 7087245
+project-id = 531761

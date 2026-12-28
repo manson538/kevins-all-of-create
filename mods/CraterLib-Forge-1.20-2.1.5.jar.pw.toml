@@ -1,0 +1,13 @@
+name = "CraterLib"
+filename = "CraterLib-Forge-1.20-2.1.5.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6534/762/CraterLib-Forge-1.20-2.1.5.jar"
+hash-format = "sha1"
+hash = "8ce089dc8006558e1d61bc859b2421e63ed6366e"
+
+[update]
+[update.curseforge]
+file-id = 6534762
+project-id = 867099

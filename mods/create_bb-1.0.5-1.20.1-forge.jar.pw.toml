@@ -1,0 +1,13 @@
+name = "Create: Blocks & Bogies"
+filename = "create_bb-1.0.5-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6961/209/create_bb-1.0.5-1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "c88ec978104f79b20e2be281c56d3c636dd80f06"
+
+[update]
+[update.curseforge]
+file-id = 6961209
+project-id = 1317252

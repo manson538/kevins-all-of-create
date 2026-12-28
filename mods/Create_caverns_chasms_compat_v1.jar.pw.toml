@@ -1,0 +1,13 @@
+name = "Create x Caverns & Chasms Compat"
+filename = "Create_caverns_chasms_compat_v1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6535/205/Create_caverns_chasms_compat_v1.jar"
+hash-format = "sha1"
+hash = "804707d007b1141abe7a153314ab50fe36c434ee"
+
+[update]
+[update.curseforge]
+file-id = 6535205
+project-id = 1266763

@@ -1,0 +1,13 @@
+name = "Create: Totem Factory"
+filename = "totemfactory-1.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5131/499/totemfactory-1.0.jar"
+hash-format = "sha1"
+hash = "6fbfb405b80f0ef1bacd813e48fa0208333716e2"
+
+[update]
+[update.curseforge]
+file-id = 5131499
+project-id = 978675

@@ -1,0 +1,13 @@
+name = "Create Questing"
+filename = "Create_Questing-FORGE-1.20.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5036/787/Create_Questing-FORGE-1.20.1-1.0.0.jar"
+hash-format = "sha1"
+hash = "823105e229924fedd6ade709297ab742fc5bb5e5"
+
+[update]
+[update.curseforge]
+file-id = 5036787
+project-id = 591861

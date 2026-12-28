@@ -1,0 +1,13 @@
+name = "FastSuite"
+filename = "FastSuite-1.20.1-5.1.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7428/292/FastSuite-1.20.1-5.1.1.jar"
+hash-format = "sha1"
+hash = "dfceb81524a9e1be19bf89d0281c05b6edf5326c"
+
+[update]
+[update.curseforge]
+file-id = 7428292
+project-id = 475117

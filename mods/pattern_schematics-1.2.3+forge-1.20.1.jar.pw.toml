@@ -1,0 +1,13 @@
+name = "Create: Pattern Schematics"
+filename = "pattern_schematics-1.2.3+forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6310/778/pattern_schematics-1.2.3%2bforge-1.20.1.jar"
+hash-format = "sha1"
+hash = "d752660d32d4f87b4c4d7fee49bafdf9d011529e"
+
+[update]
+[update.curseforge]
+file-id = 6310778
+project-id = 1072349

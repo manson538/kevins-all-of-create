@@ -1,0 +1,13 @@
+name = "Only Hammers"
+filename = "onlyhammers-1.20.1-0.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/p5wmRC3H/versions/ixjYIfc8/onlyhammers-1.20.1-0.9.jar"
+hash-format = "sha1"
+hash = "fbc52e8a3d11b334f8a3e379bef986d0ce278a55"
+
+[update]
+[update.modrinth]
+mod-id = "p5wmRC3H"
+version = "ixjYIfc8"

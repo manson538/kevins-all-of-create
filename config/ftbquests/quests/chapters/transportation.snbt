@@ -2,15 +2,32 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "transportation"
-	group: "62A749137B71D06F"
-	icon: {
-		id: "immersive_aircraft:biplane"
-	}
+	group: "3B8AF43E1258A852"
+	icon: "create:track_station"
 	id: "42A2A61E91FED9D3"
-	images: [ ]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
+		{
+			id: "2F07087EE904E14F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2EA90804414ADFC4"
+				table_id: 5249651026717322459L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.2d
+			subtitle: "All Aboarrrrddddd!! Get that train ready and moving!"
+			tasks: [{
+				advancement: "create:train"
+				criterion: ""
+				id: "50EFE681A8501B44"
+				type: "advancement"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
 		{
 			dependencies: ["4230AD68B84A6FBE"]
 			id: "65EA25D2DDEE694F"
@@ -27,9 +44,10 @@
 					type: "random"
 				}
 			]
+			subtitle: "Slow but easy to maneuver. Immersive Aircraft"
 			tasks: [{
 				id: "39D98162099B089B"
-				item: { count: 1, id: "immersive_aircraft:airship" }
+				item: "immersive_aircraft:airship"
 				type: "item"
 			}]
 			x: -2.0d
@@ -51,9 +69,10 @@
 					type: "random"
 				}
 			]
+			subtitle: "Slow and fuel hungry but carries an entire storage"
 			tasks: [{
 				id: "7BD3EAA8151EDAAD"
-				item: { count: 1, id: "immersive_aircraft:cargo_airship" }
+				item: "immersive_aircraft:cargo_airship"
 				type: "item"
 			}]
 			x: -2.0d
@@ -75,9 +94,10 @@
 					type: "random"
 				}
 			]
+			subtitle: "Fast and rather reliable. Make sure your runway is long enough"
 			tasks: [{
 				id: "160D7C8A249CD015"
-				item: { count: 1, id: "immersive_aircraft:biplane" }
+				item: "immersive_aircraft:biplane"
 				type: "item"
 			}]
 			x: -4.0d
@@ -99,9 +119,10 @@
 					type: "random"
 				}
 			]
+			subtitle: "Muscle-powered copter. Give it a good push and off it flies!"
 			tasks: [{
 				id: "01E230A4AA53DBC3"
-				item: { count: 1, id: "immersive_aircraft:gyrodyne" }
+				item: "immersive_aircraft:gyrodyne"
 				type: "item"
 			}]
 			x: -4.0d
@@ -124,188 +145,176 @@
 			]
 			shape: "hexagon"
 			size: 1.2d
+			subtitle: "Perfect for building, and that's about it"
 			tasks: [{
-				id: "4D168EFC75F0CDAE"
-				item: { count: 1, id: "create:propeller" }
+				id: "1ED49B3DD597FE00"
+				item: "immersive_aircraft:quadrocopter"
 				type: "item"
 			}]
 			x: -3.0d
 			y: 1.5d
 		}
 		{
+			id: "0FCB25BA5EB5E745"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6899794CB1F7EDC0"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.2d
+			subtitle: "Chains together individual Minecarts, causing them to move as a group."
+			tasks: [{
+				id: "5BF0C40A7DF64D39"
+				item: "create:minecart_coupling"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0FCB25BA5EB5E745"]
+			id: "13D0C3A396600BC2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3AD03963FC4E46CA"
+				table_id: 5001068052608706388L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "A Minecart that can fit many things"
+			tasks: [{
+				id: "17023C175FF84295"
+				item: "minecraft:minecart"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["13D0C3A396600BC2"]
+			id: "66BA2E2620CE457D"
+			shape: "square"
+			tasks: [{
+				id: "1AED7B5772FDFA28"
+				item: "minecraft:chest_minecart"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["13D0C3A396600BC2"]
+			id: "05A51DE582D03EEB"
+			shape: "square"
+			tasks: [{
+				id: "4B5EB9BA8BBBCA1E"
+				item: "minecraft:furnace_minecart"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["13D0C3A396600BC2"]
+			id: "705531718201E1EA"
+			shape: "square"
+			tasks: [{
+				id: "4F758873150E3C30"
+				item: "minecraft:tnt_minecart"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["13D0C3A396600BC2"]
+			id: "3475F448CA9DD03E"
+			shape: "square"
+			tasks: [{
+				id: "3B54C78523C473E8"
+				item: "minecraft:hopper_minecart"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["13D0C3A396600BC2"]
+			id: "334E2CEDA5DC2C60"
+			rewards: [{
+				id: "5BDECE211B25E3B8"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			tasks: [{
+				id: "20A5D424AE4A02B3"
+				item: "supplementaries:dispenser_minecart"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2F07087EE904E14F"]
+			id: "0F35AF004588B678"
+			rewards: [
+				{
+					id: "1E213483115AC02B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "493EE997299341FF"
+					table_id: 5249651026717322459L
+					type: "random"
+				}
+			]
+			subtitle: "The thing your train goes on. No tracks, no train"
+			tasks: [{
+				id: "6A0A0000CF712141"
+				item: "create:track"
+				title: "Any Train Track"
+				type: "item"
+			}]
+			title: "Train Tracks"
+			x: -0.5d
+			y: 0.0d
+		}
+		{
 			dependencies: ["4230AD68B84A6FBE"]
 			id: "63FF301B02B67929"
+			subtitle: "A flying fortress, slow but heavily armed"
 			tasks: [{
 				id: "0F65EAB65CBF9112"
-				item: { count: 1, id: "immersive_aircraft:warship" }
+				item: "immersive_aircraft:warship"
 				type: "item"
 			}]
 			x: -3.0d
 			y: 3.0d
 		}
 		{
-			id: "2D0BBF1DF08E9BE4"
-			tasks: [{
-				id: "4A92390251842D4C"
-				item: { count: 1, id: "immersive_aircraft:improved_landing_gear" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: 1.0d
-		}
-		{
-			id: "5617843A53250073"
-			tasks: [{
-				id: "4D3FDD747532C624"
-				item: { count: 1, id: "immersive_aircraft:hull_reinforcement" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: 2.0d
-		}
-		{
-			id: "54F822E2D1B7890D"
-			tasks: [{
-				id: "1FA3F7E3B8584F70"
-				item: { count: 1, id: "immersive_aircraft:gyroscope_dials" }
-				type: "item"
-			}]
-			x: 1.0d
-			y: 1.0d
-		}
-		{
-			id: "6E5D15D4DE6F5584"
-			tasks: [{
-				id: "50830924002D5A02"
-				item: { count: 1, id: "immersive_aircraft:gyroscope_hud" }
-				type: "item"
-			}]
-			x: 1.0d
-			y: 2.0d
-		}
-		{
-			id: "466F53D10DF241FE"
-			tasks: [{
-				id: "6EABEADFF2CEF2D9"
-				item: { count: 1, id: "immersive_aircraft:gyroscope" }
-				type: "item"
-			}]
-			x: 2.0d
-			y: 1.0d
-		}
-		{
-			id: "0D6431E6CC20CCC5"
-			tasks: [{
-				id: "478146320BE292D4"
-				item: { count: 1, id: "immersive_aircraft:sturdy_pipes" }
-				type: "item"
-			}]
-			x: 2.0d
-			y: 2.0d
-		}
-		{
-			id: "2B51030D87EFB0A2"
-			tasks: [{
-				id: "66E6ED212CEA8A51"
-				item: { count: 1, id: "immersive_aircraft:industrial_gears" }
-				type: "item"
-			}]
-			x: 3.0d
-			y: 1.0d
-		}
-		{
-			id: "2A1B37D9EA24777B"
-			tasks: [{
-				id: "08AD294FA61CAB63"
-				item: { count: 1, id: "immersive_aircraft:steel_boiler" }
-				type: "item"
-			}]
-			x: 3.0d
-			y: 2.0d
-		}
-		{
-			id: "474D2A76B634B21B"
-			tasks: [{
-				id: "6AA5C887A3996FEF"
-				item: { count: 1, id: "immersive_aircraft:nether_engine" }
-				type: "item"
-			}]
-			x: 4.0d
-			y: 1.0d
-		}
-		{
-			id: "03CD30560CC82ACC"
-			tasks: [{
-				id: "418B7AC849725D4B"
-				item: { count: 1, id: "immersive_aircraft:eco_engine" }
-				type: "item"
-			}]
-			x: 4.0d
-			y: 2.0d
-		}
-		{
-			id: "278A665605D27418"
-			tasks: [{
-				id: "1E3B3EDBD5C071A4"
-				item: { count: 1, id: "immersive_aircraft:enhanced_propeller" }
-				type: "item"
-			}]
-			x: 5.0d
-			y: 1.0d
-		}
-		{
-			id: "726800AC7F7C161F"
-			tasks: [{
-				id: "0509984417351639"
-				item: { count: 1, id: "immersive_aircraft:telescope" }
-				type: "item"
-			}]
-			x: 5.0d
-			y: 2.0d
-		}
-		{
-			id: "1124C2ECF0808036"
-			tasks: [{
-				id: "5A7A6B1A0E44D996"
-				item: { count: 1, id: "immersive_aircraft:heavy_crossbow" }
-				type: "item"
-			}]
-			x: 6.0d
-			y: 1.0d
-		}
-		{
-			id: "2FDFF69D73F47CF8"
-			tasks: [{
-				id: "084D2DFA5362EA53"
-				item: { count: 1, id: "immersive_aircraft:rotary_cannon" }
-				type: "item"
-			}]
-			x: 6.0d
-			y: 2.0d
-		}
-		{
 			dependencies: ["4230AD68B84A6FBE"]
-			id: "673368ABD9144D6D"
-			rewards: [
-				{
-					id: "3EBAE35F7961308C"
-					type: "xp"
-					xp: 100
-				}
-				{
-					exclude_from_claim_all: true
-					id: "5D4CA4CFB0E3C467"
-					table_id: 5001068052608706388L
-					type: "random"
-				}
-			]
+			id: "469C576B27224056"
 			tasks: [{
-				id: "70CA51D678D2C924"
-				item: { count: 1, id: "immersive_aircraft:quadrocopter" }
+				id: "7B061A0174671F39"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "createornithopterglider:gliders"
+					}
+				}
+				title: "Ornithopter Glider"
 				type: "item"
 			}]
 			x: -3.0d
 			y: 0.0d
 		}
 	]
+	title: " &eTransportation"
 }

@@ -1,0 +1,13 @@
+name = "GeckoLib"
+filename = "geckolib-forge-1.20.1-4.8.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7025/129/geckolib-forge-1.20.1-4.8.2.jar"
+hash-format = "sha1"
+hash = "395a9f21a36dc8466d67c2af67a904e7013460d1"
+
+[update]
+[update.curseforge]
+file-id = 7025129
+project-id = 388172

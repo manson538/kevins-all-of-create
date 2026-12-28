@@ -1,0 +1,13 @@
+name = "Create: Alcoholic Beverages"
+filename = "create_alcoholic_beverages-1.1.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6742/773/create_alcoholic_beverages-1.1.0-forge-1.20.1.jar"
+hash-format = "sha1"
+hash = "0bbc9476d5249e1c6faa268e23e7b6275d4907ff"
+
+[update]
+[update.curseforge]
+file-id = 6742773
+project-id = 1300272

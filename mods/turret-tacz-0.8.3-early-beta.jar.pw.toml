@@ -1,0 +1,13 @@
+name = "Turret TaCZ Addon"
+filename = "turret-tacz-0.8.3-early-beta.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DUgN72O9/versions/rzsF2hKe/turret-tacz-0.8.3-early-beta.jar"
+hash-format = "sha1"
+hash = "5dac5706e6ebf92699c7a41f7d7014c95449f182"
+
+[update]
+[update.modrinth]
+mod-id = "DUgN72O9"
+version = "rzsF2hKe"

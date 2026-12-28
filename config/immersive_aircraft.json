@@ -30,11 +30,6 @@
   "dropUpgrades": false,
   "regenerateHealthEveryNTicks": 0,
   "requireShiftForRepair": false,
-  "defaultCanEnter": true,
-  "canEnter": {
-    "#immersive_aircraft:water_animals": false,
-    "minecraft:player": false
-  },
   "bombBayEntity": {
     "minecraft:egg": "minecraft:chicken"
   },
@@ -43,19 +38,18 @@
   "fuelList": {
     "minecraft:blaze_powder": 1200
   },
-  "fluidFuelList": {},
   "validDimensions": {
+    "minecraft:the_end": true,
     "minecraft:overworld": true,
-    "minecraft:the_nether": true,
-    "minecraft:the_end": true
+    "minecraft:the_nether": true
   },
   "gunpowderAmmunition": {
     "minecraft:gunpowder": 100
   },
   "arrowAmmunition": {
-    "minecraft:tipped_arrow": 100,
     "minecraft:spectral_arrow": 100,
-    "minecraft:arrow": 100
+    "minecraft:arrow": 100,
+    "minecraft:tipped_arrow": 100
   },
   "bombBayAmmunition": {
     "minecraft:tnt": 100

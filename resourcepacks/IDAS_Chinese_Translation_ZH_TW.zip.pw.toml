@@ -1,0 +1,13 @@
+name = "ZH_TW Chinese translations for the IDAS Mod."
+filename = "IDAS Chinese Translation ZH TW.zip"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/5136/808/IDAS%20Chinese%20Translation%20ZH%20TW.zip"
+hash-format = "sha1"
+hash = "6b057756e182271576c870b3952696d903206884"
+
+[update]
+[update.curseforge]
+file-id = 5136808
+project-id = 979654

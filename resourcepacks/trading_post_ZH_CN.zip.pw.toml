@@ -1,0 +1,13 @@
+name = "Trading Post unofficial ZH_CN Translation"
+filename = "trading post ZH CN.zip"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/5136/858/trading%20post%20ZH%20CN.zip"
+hash-format = "sha1"
+hash = "bdc4820711ea4f43a5636801349ad0aa3370658f"
+
+[update]
+[update.curseforge]
+file-id = 5136858
+project-id = 979669

@@ -3,12 +3,9 @@
 	default_quest_shape: ""
 	filename: "epump_dat_oil"
 	group: "3B8AF43E1258A852"
-	icon: {
-		id: "createdieselgenerators:diesel_engine"
-	}
+	icon: "createdieselgenerators:diesel_engine"
 	id: "06DB0353E8EA3593"
-	images: [ ]
-	order_index: 9
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
@@ -32,9 +29,10 @@
 				}
 			]
 			shape: "hexagon"
+			subtitle: "Diesel Generators are a compact way of generating kinetic energy."
 			tasks: [{
 				id: "51B72972B2A34382"
-				item: { count: 1, id: "createdieselgenerators:diesel_engine" }
+				item: "createdieselgenerators:diesel_engine"
 				type: "item"
 			}]
 			x: 5.0d
@@ -60,9 +58,10 @@
 				}
 			]
 			shape: "hexagon"
+			subtitle: "Modular Diesel Generators function like normal Diesel generators. They can be stacked. They will generate stress proportionally to how much engines you stack."
 			tasks: [{
 				id: "118BA0269DB8F06D"
-				item: { count: 1, id: "createdieselgenerators:large_diesel_engine" }
+				item: "createdieselgenerators:large_diesel_engine"
 				type: "item"
 			}]
 			x: 4.0d
@@ -85,9 +84,10 @@
 				}
 			]
 			shape: "hexagon"
+			subtitle: "Huge Diesel Engines connect to Shafts, they will start generating Kinetic Energy, once you give them some fuel."
 			tasks: [{
 				id: "6A5744228C8D11E6"
-				item: { count: 1, id: "createdieselgenerators:huge_diesel_engine" }
+				item: "createdieselgenerators:huge_diesel_engine"
 				type: "item"
 			}]
 			x: 6.0d
@@ -111,12 +111,12 @@
 			tasks: [
 				{
 					id: "3E50F8DEAE915D5E"
-					item: { count: 1, id: "createdieselgenerators:basin_lid" }
+					item: "createdieselgenerators:basin_lid"
 					type: "item"
 				}
 				{
 					id: "4627B1BE30B17686"
-					item: { count: 1, id: "create:basin" }
+					item: "create:basin"
 					type: "item"
 				}
 			]
@@ -142,7 +142,7 @@
 			shape: "rsquare"
 			tasks: [{
 				id: "1B6BCE37EB7190EF"
-				item: { count: 1, id: "createdieselgenerators:ethanol_bucket" }
+				item: "createdieselgenerators:ethanol_bucket"
 				type: "item"
 			}]
 			x: 2.5d
@@ -155,9 +155,10 @@
 				type: "xp"
 				xp: 80
 			}]
+			subtitle: "Use to check for Crude Oil Deposits. Create Diesel Generators."
 			tasks: [{
 				id: "2979BF3067916B70"
-				item: { count: 1, id: "createdieselgenerators:oil_scanner" }
+				item: "createdieselgenerators:oil_scanner"
 				type: "item"
 			}]
 			x: 2.5d
@@ -179,9 +180,10 @@
 				}
 			]
 			shape: "octagon"
+			subtitle: "Use on a Diesel Engine to silence it. Create Diesel Generators."
 			tasks: [{
 				id: "2F4DA8B3C7707FFE"
-				item: { count: 1, id: "createdieselgenerators:engine_silencer" }
+				item: "createdieselgenerators:engine_silencer"
 				type: "item"
 			}]
 			x: 4.0d
@@ -202,9 +204,10 @@
 					type: "random"
 				}
 			]
+			subtitle: "Apply a Distillation Controller to a Fluid tank to create a Distillation Tower."
 			tasks: [{
 				id: "3BCBBA685843A0A2"
-				item: { count: 1, id: "createdieselgenerators:distillation_controller" }
+				item: "createdieselgenerators:distillation_controller"
 				type: "item"
 			}]
 			x: 7.5d
@@ -229,22 +232,22 @@
 			tasks: [
 				{
 					id: "62D912CB16B7080C"
-					item: { count: 1, id: "createdieselgenerators:pumpjack_bearing" }
+					item: "createdieselgenerators:pumpjack_bearing"
 					type: "item"
 				}
 				{
 					id: "6159B43A8B14318B"
-					item: { count: 1, id: "createdieselgenerators:pumpjack_head" }
+					item: "createdieselgenerators:pumpjack_head"
 					type: "item"
 				}
 				{
 					id: "3AEE1749D2E8CCB6"
-					item: { count: 1, id: "createdieselgenerators:pumpjack_crank" }
+					item: "createdieselgenerators:pumpjack_crank"
 					type: "item"
 				}
 				{
 					id: "38E43FA0130F67B8"
-					item: { count: 1, id: "createdieselgenerators:canister" }
+					item: "createdieselgenerators:canister"
 					type: "item"
 				}
 			]
@@ -263,7 +266,7 @@
 			shape: "pentagon"
 			tasks: [{
 				id: "6470E1BF80AA6378"
-				item: { count: 1, id: "createdieselgenerators:crude_oil_bucket" }
+				item: "createdieselgenerators:crude_oil_bucket"
 				type: "item"
 			}]
 			x: 3.5d
@@ -283,7 +286,7 @@
 			shape: "rsquare"
 			tasks: [{
 				id: "0625E17A61F5F825"
-				item: { count: 1, id: "createdieselgenerators:gasoline_bucket" }
+				item: "createdieselgenerators:gasoline_bucket"
 				type: "item"
 			}]
 			x: 5.0d
@@ -303,7 +306,7 @@
 			shape: "rsquare"
 			tasks: [{
 				id: "5CA753F27AD65160"
-				item: { count: 1, id: "createdieselgenerators:diesel_bucket" }
+				item: "createdieselgenerators:diesel_bucket"
 				type: "item"
 			}]
 			x: 5.0d
@@ -327,7 +330,7 @@
 			]
 			tasks: [{
 				id: "55F5B161C910687D"
-				item: { count: 1, id: "create:fluid_tank" }
+				item: "create:fluid_tank"
 				type: "item"
 			}]
 			x: 6.5d
@@ -349,13 +352,15 @@
 				}
 			]
 			shape: "octagon"
+			subtitle: "Use on a Diesel Engine make it faster. Create Diesel Generators."
 			tasks: [{
 				id: "580D0804F5BC737B"
-				item: { count: 1, id: "createdieselgenerators:engine_turbocharger" }
+				item: "createdieselgenerators:engine_turbocharger"
 				type: "item"
 			}]
 			x: 5.0d
 			y: 5.0d
 		}
 	]
+	title: " &ePump Dat Oil"
 }

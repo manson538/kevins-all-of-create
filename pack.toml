@@ -1,13 +1,13 @@
 name = "Kevin's All of Create"
 author = "Kevin"
-version = "3.1.0"
+version = "2.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "f8072ed09ad93b6f638d2fea25b92122d63584dbe54b85410fdd1aafd1665dcc"
+hash = "fad6e7c8c1947db4d7dc1e1edcf17bd336cae3fae61ea02bb2fa1b2ff038e8b3"
 
 [versions]
-minecraft = "1.21.1"
-neoforge = "21.1.267"
+forge = "47.4.2"
+minecraft = "1.20.1"

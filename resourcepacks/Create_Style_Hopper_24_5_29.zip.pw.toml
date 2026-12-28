@@ -1,0 +1,13 @@
+name = "Create Style Hopper"
+filename = "Create_Style_Hopper_24_5_29.zip"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/5380/486/Create_Style_Hopper_24_5_29.zip"
+hash-format = "sha1"
+hash = "0b219947e6a5ed43eadd05b24163b8282fcd902f"
+
+[update]
+[update.curseforge]
+file-id = 5380486
+project-id = 840329

@@ -1,0 +1,13 @@
+name = "Create: Let The Adventure Begin"
+filename = "create_ltab-3.6.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fUa6OtBG/versions/Vb1mZ3qu/create_ltab-3.6.2.jar"
+hash-format = "sha1"
+hash = "330a27841d6472bd4a6994f3cf794b6a59909a38"
+
+[update]
+[update.modrinth]
+mod-id = "fUa6OtBG"
+version = "Vb1mZ3qu"

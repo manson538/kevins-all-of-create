@@ -1,0 +1,13 @@
+name = "FTB Quests (NeoForge)"
+filename = "ftb-quests-forge-2001.4.14.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6829/212/ftb-quests-forge-2001.4.14.jar"
+hash-format = "sha1"
+hash = "479d9ad654984f5cedf23c14a311f3cff4efbcb7"
+
+[update]
+[update.curseforge]
+file-id = 6829212
+project-id = 289412
